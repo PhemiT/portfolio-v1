@@ -39,7 +39,7 @@ export const selectedProjects: Project[] = [
   },
   {
     id: "techconnect",
-    heading: "Van Iyke TechConnect",
+    heading: "VI TechConnect",
     desc: "A business website for a software, AI automation and cybersecurity practice, with animated sections and an email-ready enquiry form.",
     tools: ["HTML5", "CSS3", "JavaScript", "Vercel", "Cloudflare"],
     liveLink: "https://www.vaniyketechconnect.com/",

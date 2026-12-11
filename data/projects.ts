@@ -38,6 +38,21 @@ export const selectedProjects: Project[] = [
     featured: true
   },
   {
+    id: "techconnect",
+    heading: "Van Iyke TechConnect",
+    desc: "A business website for a software, AI automation and cybersecurity practice, with animated sections and an email-ready enquiry form.",
+    tools: ["HTML5", "CSS3", "JavaScript", "Vercel", "Cloudflare"],
+    liveLink: "https://www.vaniyketechconnect.com/",
+    features: [
+      "Tabbed Single-Page Layout",
+      "Scroll-Triggered Animations",
+      "Enquiry Form with Email Delivery",
+      "Responsive & Accessible"
+    ],
+    status: "Production",
+    featured: true
+  },
+  {
     id: "paws",
     heading: "Paws Pet Gallery",
     desc: "A social pet gallery web app for discovering, posting, and sharing pet moments with high-performance server-side rendering.",
@@ -47,17 +62,6 @@ export const selectedProjects: Project[] = [
     features: ["SSR Architecture", "Interactive Carousel", "Photo Feed"],
     status: "Live App",
     featured: true
-  },
-  {
-    id: "csr-page",
-    heading: "Heyfood Clone / CSR",
-    desc: "Client-side rendered aggregator storefront built with modular UI components and responsive catalogue browsing.",
-    tools: ["React", "Material-UI", "Node.js", "MongoDB"],
-    repoLink: "https://github.com/PhemiT/test-client",
-    liveLink: "https://test-client-alpha.vercel.app/",
-    features: ["REST API Endpoints", "Client-Side Rendering", "Store Catalog"],
-    status: "Concept",
-    featured: false
   }
 ];
 
@@ -123,5 +127,14 @@ export const archiveProjects: Project[] = [
     repoLink: "https://github.com/PhemiT/wordle-clone",
     liveLink: "https://wordle-clone-phemi-t.vercel.app/",
     features: ["Keyboard Integration", "Color-Coded Feedback", "Word Validation"]
+  },
+  {
+    id: "csr-page",
+    heading: "Heyfood Clone / CSR",
+    desc: "Client-side rendered aggregator storefront built with modular UI components and responsive catalogue browsing.",
+    tools: ["React", "Material-UI", "Node.js", "MongoDB"],
+    repoLink: "https://github.com/PhemiT/test-client",
+    liveLink: "https://test-client-alpha.vercel.app/",
+    features: ["REST API Endpoints", "Client-Side Rendering", "Store Catalog"]
   }
 ];
